@@ -1,0 +1,91 @@
+[global]
+    # Position and size
+    origin = top-right
+    offset = (16, 16)
+    width = 320
+    height = (0, 240)
+    gap_size = 8
+    notification_limit = 5
+    layer = overlay
+
+    # Text
+    font = JetBrainsMono Nerd Font 11
+    line_height = 3
+    markup = full
+    format = "<b>%s</b>\n%b"
+    word_wrap = yes
+
+    # Frame and spacing
+    corner_radius = 12
+    corners = all
+    frame_width = 2
+    padding = 14
+    horizontal_padding = 18
+    text_icon_padding = 12
+    separator_height = 0
+
+    # Icons
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 48
+    icon_corner_radius = 8
+
+    # Progress bar
+    progress_bar = true
+    progress_bar_height = 6
+    progress_bar_frame_width = 0
+    progress_bar_corner_radius = 3
+    progress_bar_min_width = 150
+    progress_bar_max_width = 300
+
+    # Behaviour
+    sort = yes
+    indicate_hidden = yes
+    stack_duplicates = true
+    hide_duplicate_count = false
+    sticky_history = yes
+    history_length = 20
+    fullscreen = delay
+
+    # Mouse
+    mouse_left_click = close_current
+    mouse_middle_click = do_action
+    mouse_right_click = close_all
+
+
+[urgency_low]
+    background = "#1e1e2e"
+    foreground = "#a6adc8"
+    frame_color = "#45475a"
+    timeout = 4
+
+[urgency_normal]
+    background = "#1e1e2e"
+    foreground = "#cdd6f4"
+    frame_color = "#cba6f7"
+    timeout = 5
+
+[urgency_critical]
+    background = "#1e1e2e"
+    foreground = "#f38ba8"
+    frame_color = "#f38ba8"
+    timeout = 0
+
+
+# Volume popup (must stay below the urgency sections)
+[volume]
+    appname = Volume
+    format = "<b>%s</b>"
+    foreground = "#cdd6f4"
+    frame_color = "#313244"
+    highlight = "#cba6f7"
+    timeout = 2
+    history_ignore = yes
+    fullscreen = show
+
+# Greyed out when muted (must stay below [volume])
+[volume_muted]
+    appname = Volume
+    category = muted
+    foreground = "#6c7086"
+    highlight = "#45475a"

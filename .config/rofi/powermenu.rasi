@@ -1,0 +1,78 @@
+@import "catppuccin-mocha"
+
+* {
+    font: "JetBrainsMono Nerd Font 12";
+    background-color: transparent;
+
+    text-color: @text;
+    border-color: @surface1;
+
+    selected-normal-background: @surface1;
+    selected-normal-foreground: @mauve;
+}
+
+window {
+    width: 620px;
+    padding: 25px;
+
+    background-color: @base;
+
+    border: 2px;
+    border-color: @surface1;
+    border-radius: 20px;
+}
+
+mainbox {
+    orientation: vertical;
+    children: [ listview ];
+    spacing: 0px;
+}
+
+listview {
+    columns: 4;
+    lines: 1;
+
+    fixed-height: true;
+    fixed-columns: true;
+
+    spacing: 12px;
+    scrollbar: false;
+    cycle: false;
+}
+
+element {
+    orientation: vertical;
+    padding: 20px 8px;
+
+    border: 2px;
+    border-radius: 14px;
+    border-color: transparent;
+
+    background-color: @surface0;
+}
+
+element normal.normal {
+    background-color: @surface0;
+    text-color: @text;
+}
+
+element selected.normal {
+    background-color: @surface1;
+    text-color: @mauve;
+
+    border-color: @mauve;
+}
+
+element-text {
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+
+    background-color: transparent;
+    text-color: inherit;
+
+    font: "JetBrainsMono Nerd Font 12";
+}
+
+element-icon {
+    size: 0px;
+}
