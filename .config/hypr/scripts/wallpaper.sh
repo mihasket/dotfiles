@@ -31,6 +31,9 @@ done < <(hyprctl monitors | awk '/^Monitor/ {print $2}')
 # Remember the choice after a reboot (original config is backed up once)
 [[ -f $CONF && ! -f $CONF.bak ]] && cp "$CONF" "$CONF.bak"
 cat >"$CONF" <<EOF
+splash = false
+ipc = true
+
 wallpaper {
     monitor =
     path = $selected
